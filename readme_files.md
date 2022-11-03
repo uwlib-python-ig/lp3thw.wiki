@@ -6,9 +6,9 @@ For example, if this exists...
 lp3thw
  |
  |---ex01
-      |
-      |---bmr_ex01.py
-      |---bmr_ex01_a.py
+ |    |
+ |    |---bmr_ex01.py
+ |    |---bmr_ex01_a.py
  |
  |
  [...]
@@ -18,10 +18,10 @@ lp3thw
 lp3thw
  |
  |---ex01
-      |
-      |---bmr_ex01.py
-      |---bmr_ex01_a.py
-      |---README.md
+ |    |
+ |    |---bmr_ex01.py
+ |    |---bmr_ex01_a.py
+ |    |---README.md
  |
  |
  [...]
@@ -31,7 +31,8 @@ lp3thw
 # EXERCISE [#]
 ```
 You can add some general information about the exercise under this heading if you like.  
-**To share your notes, create a subheading that looks like this:**
+
+**To share your notes, you can create a subheading that looks like this:**
 ```
 ## [name or initials] notes
 ```
