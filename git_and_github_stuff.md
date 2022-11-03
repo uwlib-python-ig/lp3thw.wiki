@@ -1,0 +1,2 @@
+# git and GitHub information
+We went through some [basic git and GitHub stuff](https://github.com/uw-libraries-python-interest-group/meetings/blob/main/2021_02_11.md#basic-git-and-github-stuff) at our 2021-02-11 meeting, and worked through getting set up to contribute using a command-line interface. There are plenty of options for using a graphical user interface as well, including [GitHub Desktop](https://desktop.github.com/) and the [Git for Windows](https://gitforwindows.org/) Git GUI tool.
