@@ -1,0 +1,1 @@
+📧 [contact the UW Libraries Python Interest Group](mailto:mailto:uwlib_pig@u.washington.edu) 📧
